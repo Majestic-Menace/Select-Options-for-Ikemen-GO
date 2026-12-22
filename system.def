@@ -9,10 +9,10 @@
 category = chars
 ; style / stage.style pick what the game shows AND what the panel previews and
 ; edits: the rows below always belong to the style drawn behind the panel.
-style = classic
+style = sliding
 customize.section = players
-stage.style = carousel
-stage.customize.section = st_basic
+stage.style = sliding
+stage.customize.section = st_sliding
 debug = 0
 ; Prefer embedded MODULE blocks inside SelectOptions.lua (unified
 ; package). These paths are only a fallback if extract fails.
@@ -123,14 +123,16 @@ main.right = 3
 ; the Native grid's tilt for this pack.  Missing, it follows main.left, which is
 ; what the cross always did.  Projection ON only: a flat cross has no lean to pin,
 ; so [p1 off] holds no key for it.
-main.projcol = 1
+main.projcol = 0
+; Fan bend factor for this player (panel: "P1 Projection bend").
+main.bend = 2.5
 ; ON (panel: CAROUSEL > PLAYER 1 > "Left/right around flat column"): the hinge of
 ; the projection is the column where every row of the cross reaches the same x --
 ; read off the [Cell Projection] spacing/offset -- instead of the anchor column
 ; main.projcol names.  The cells keep their places either way; only which column
 ; comes out straight moves, and with it the tilt every row carries.
 ; Projection ON only: a flat cross has no skew to hinge, so [p1 off] holds no key.
-main.center = 0
+main.center = 1
 down.rows = 4
 down.left = 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
 down.right = 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
@@ -144,9 +146,10 @@ cursor.pos.x = 2
 main.pos  = 800, 285
 main.left = 3
 main.right = 3
-; same anchor column and hinge switch for the second player (panel: CAROUSEL > PLAYER 2)
-main.projcol = 1
-main.center = 0
+; same anchor column, bend and hinge switch for the second player (panel: CAROUSEL > PLAYER 2)
+main.projcol = 0
+main.bend = 0
+main.center = 1
 down.rows = 4
 down.left = 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
 down.right = 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
@@ -179,7 +182,7 @@ random.scale = 1, 1
 random.pos = -2, 0, 0, 0
 bg.scale = 1, 1
 portrait.pos = 0, 0
-bend = 1
+bend = 0
 cell.size = 24, 24
 spacing = 0
 cursor.scale = 1, 1
@@ -263,61 +266,61 @@ left = 0, 0
 ; half of the cross stayed flat and the fan never matched Sliding/Native.
 cell.*-0.xangle = 10
 cell.*-0.projection = perspective
-cell.*-0.focallength = 50
+cell.*-0.focallength = 150
 cell.*-0.spacing = 7.5, 0
 cell.*-0.scale = 0.3, 0.3
 cell.*-0.offset = -11, -46
 cell.*-1.xangle = 10
 cell.*-1.projection = perspective
-cell.*-1.focallength = 50
+cell.*-1.focallength = 150
 cell.*-1.spacing = 8.75, -46
 cell.*-1.scale = 0.315, 0.315
 cell.*-1.offset = -16, 0
 cell.*-2.xangle = 10
 cell.*-2.projection = perspective
-cell.*-2.focallength = 50
+cell.*-2.focallength = 150
 cell.*-2.spacing = 10, -22
 cell.*-2.scale = 0.325, 0.325
 cell.*-2.offset = -21, 0
 cell.*-3.xangle = 10
 cell.*-3.projection = perspective
-cell.*-3.focallength = 50
+cell.*-3.focallength = 150
 cell.*-3.spacing = 11.5, -13.5
 cell.*-3.scale = 0.34, 0.34
 cell.*-3.offset = -27, 0
 cell.*-4.xangle = 10
 cell.*-4.projection = perspective
-cell.*-4.focallength = 50
+cell.*-4.focallength = 150
 cell.*-4.spacing = 13, -8.5
 cell.*-4.scale = 0.355, 0.355
 cell.*-4.offset = -33, 0
 cell.*-5.xangle = 10
 cell.*-5.projection = perspective
-cell.*-5.focallength = 50
+cell.*-5.focallength = 150
 cell.*-5.spacing = 14.5, -5
 cell.*-5.scale = 0.37, 0.37
 cell.*-5.offset = -39, 0
 cell.*-6.xangle = 10
 cell.*-6.projection = perspective
-cell.*-6.focallength = 50
+cell.*-6.focallength = 150
 cell.*-6.spacing = 16.25, -2.2
 cell.*-6.scale = 0.39, 0.39
 cell.*-6.offset = -46, 0
 cell.*-7.xangle = 10
 cell.*-7.projection = perspective
-cell.*-7.focallength = 50
+cell.*-7.focallength = 150
 cell.*-7.spacing = 18.375, 0.3
 cell.*-7.scale = 0.405, 0.405
 cell.*-7.offset = -54, 0
 cell.*-8.xangle = 10
 cell.*-8.projection = perspective
-cell.*-8.focallength = 50
+cell.*-8.focallength = 150
 cell.*-8.spacing = 20.7, 2.7
 cell.*-8.scale = 0.422, 0.422
 cell.*-8.offset = -63, 0
 cell.*-9.xangle = 10
 cell.*-9.projection = perspective
-cell.*-9.focallength = 50
+cell.*-9.focallength = 150
 cell.*-9.spacing = 23, 5
 cell.*-9.scale = 0.46, 0.46
 cell.*-9.offset = -73, 0
@@ -370,7 +373,7 @@ slide.time = 12
 ; hides both rows while the projection is OFF and [Sliding ... off] holds no key
 ; for them.
 [Sliding p1]
-main.pos = 326, 190
+main.pos = 355, 190
 ; columns added to the LEFT of main.pos (panel: SLIDING > PLAYERS > "Left
 ; columns number"): they take negative offsets, so the anchor keeps its place on
 ; screen and the pane grows sideways
@@ -381,7 +384,9 @@ main.left = 3
 ; drawn on each side of the anchor; main.projcol names the anchor column
 ; itself so it stays put even when the counts change.  Missing, it follows
 ; main.left, which is what the pane always did.  Projection ON only.
-main.projcol = 3
+main.projcol = 4
+; Fan bend factor for P1 (panel: "P1 Projection bend").
+main.bend = 2.5
 main.right = 3
 ; ON (panel: "Left/right around flat column"): the two counts above are measured
 ; from the column that has no projection skew instead of from the pane's left
@@ -395,13 +400,15 @@ down.rows = 9
 cursor.pos.x = 2
 
 [Sliding p2]
-main.pos = 684, 190
+main.pos = 725, 190
 main.left = 3
-main.projcol = 3
+main.projcol = 4
+main.bend = 4
 main.right = 3
 main.center = 1
 down.rows = 9
 cursor.pos.x = -1
+cursor.startcell = 0, 0
 
 [Sliding general]
 portrait.scale = 1
@@ -433,7 +440,7 @@ chars.order = Left > Right
 ; Only used with Cell Projection ON; a plain number, decimals are allowed (the
 ; cells keep their positions: the engine anchors a sheared sprite by its bottom,
 ; so this only changes how the cells tip, never where they sit).
-projection.bend = 1
+projection.bend = 2
 cell.size = 24, 24
 spacing = 0
 cursor.scale = 1, 1
@@ -499,6 +506,10 @@ main.left = 7
 main.center = 1
 main.pos = 505, 190
 main.projcol = 7
+p1.cursor.startcell = 0, 0
+p2.cursor.startcell = 0, 14
+p3.cursor.startcell = 1, 0
+p4.cursor.startcell = 1, 14
 
 ; Cell Projection = 0 uses these instead of the block above.
 [Native players off]
@@ -507,6 +518,10 @@ down.rows = 9
 main.right = 8
 main.center = 0
 main.left = 8
+p1.cursor.startcell = 0, 0
+p2.cursor.startcell = 0, 16
+p3.cursor.startcell = 1
+p4.cursor.startcell = 1, 16
 
 [Native general]
 spacing = 0
@@ -696,95 +711,25 @@ STAGE_SLOT_OFFSET_Y = 20
 STAGE_SLOT_ANGLE = 0
 STAGE_SLOT_SCALE_X = 0.11
 STAGE_SLOT_SCALE_Y = 0.11
-11
+CALE_Y = 0.11
+_Y = 0.11
 .11
-
-1
-
 1
 1
-
+1
+.11
 1
 1
-
+1
+.11
 1
 1
-
+1
+.11
 1
 1
-
 1
-1
-
+.11
 1
 1
 
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-1
-1
-1
-
-1
-1
-1
-
-1
-1
-1
-1
-
-1
-1
-1
-1
-1
-1
-
-1
-
-1
-1
-1
-1
-1
-1
-1
-1
-1

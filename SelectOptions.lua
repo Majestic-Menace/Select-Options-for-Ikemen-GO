@@ -237,6 +237,7 @@ S.DEFAULT_CFG = {
     ["p1|main.left#1"] = "3",
     ["p1|main.right#1"] = "3",
     ["p1|main.projcol#1"] = "1",
+    ["p1|main.bend#1"] = "0",
     ["p1|main.center#1"] = "0",
     ["p1|down.rows#1"] = "4",
     ["p1|down.left#1|1"] = "3",
@@ -288,6 +289,7 @@ S.DEFAULT_CFG = {
     ["p2|main.left#1"] = "3",
     ["p2|main.right#1"] = "3",
     ["p2|main.projcol#1"] = "1",
+    ["p2|main.bend#1"] = "0",
     ["p2|main.center#1"] = "0",
     ["p2|down.rows#1"] = "4",
     ["p2|down.left#1|1"] = "3",
@@ -471,7 +473,7 @@ S.DEFAULT_CFG = {
     ["spacing off|left#1|2"] = "0",
     ["Cell Projection|cell.*-0.xangle#1"] = "10",
     ["Cell Projection|cell.*-0.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-0.focallength#1"] = "50",
+    ["Cell Projection|cell.*-0.focallength#1"] = "150",
     ["Cell Projection|cell.*-0.spacing#1|1"] = "7.5",
     ["Cell Projection|cell.*-0.spacing#1|2"] = "0",
     ["Cell Projection|cell.*-0.scale#1|1"] = "0.3",
@@ -480,7 +482,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-0.offset#1|2"] = "-46",
     ["Cell Projection|cell.*-1.xangle#1"] = "10",
     ["Cell Projection|cell.*-1.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-1.focallength#1"] = "50",
+    ["Cell Projection|cell.*-1.focallength#1"] = "150",
     ["Cell Projection|cell.*-1.spacing#1|1"] = "8.75",
     ["Cell Projection|cell.*-1.spacing#1|2"] = "-46",
     ["Cell Projection|cell.*-1.scale#1|1"] = "0.315",
@@ -489,7 +491,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-1.offset#1|2"] = "0",
     ["Cell Projection|cell.*-2.xangle#1"] = "10",
     ["Cell Projection|cell.*-2.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-2.focallength#1"] = "50",
+    ["Cell Projection|cell.*-2.focallength#1"] = "150",
     ["Cell Projection|cell.*-2.spacing#1|1"] = "10",
     ["Cell Projection|cell.*-2.spacing#1|2"] = "-22",
     ["Cell Projection|cell.*-2.scale#1|1"] = "0.325",
@@ -498,7 +500,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-2.offset#1|2"] = "0",
     ["Cell Projection|cell.*-3.xangle#1"] = "10",
     ["Cell Projection|cell.*-3.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-3.focallength#1"] = "50",
+    ["Cell Projection|cell.*-3.focallength#1"] = "150",
     ["Cell Projection|cell.*-3.spacing#1|1"] = "11.5",
     ["Cell Projection|cell.*-3.spacing#1|2"] = "-13.5",
     ["Cell Projection|cell.*-3.scale#1|1"] = "0.34",
@@ -507,7 +509,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-3.offset#1|2"] = "0",
     ["Cell Projection|cell.*-4.xangle#1"] = "10",
     ["Cell Projection|cell.*-4.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-4.focallength#1"] = "50",
+    ["Cell Projection|cell.*-4.focallength#1"] = "150",
     ["Cell Projection|cell.*-4.spacing#1|1"] = "13",
     ["Cell Projection|cell.*-4.spacing#1|2"] = "-8.5",
     ["Cell Projection|cell.*-4.scale#1|1"] = "0.355",
@@ -516,7 +518,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-4.offset#1|2"] = "0",
     ["Cell Projection|cell.*-5.xangle#1"] = "10",
     ["Cell Projection|cell.*-5.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-5.focallength#1"] = "50",
+    ["Cell Projection|cell.*-5.focallength#1"] = "150",
     ["Cell Projection|cell.*-5.spacing#1|1"] = "14.5",
     ["Cell Projection|cell.*-5.spacing#1|2"] = "-5",
     ["Cell Projection|cell.*-5.scale#1|1"] = "0.37",
@@ -525,7 +527,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-5.offset#1|2"] = "0",
     ["Cell Projection|cell.*-6.xangle#1"] = "10",
     ["Cell Projection|cell.*-6.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-6.focallength#1"] = "50",
+    ["Cell Projection|cell.*-6.focallength#1"] = "150",
     ["Cell Projection|cell.*-6.spacing#1|1"] = "16.25",
     ["Cell Projection|cell.*-6.spacing#1|2"] = "-2.2",
     ["Cell Projection|cell.*-6.scale#1|1"] = "0.39",
@@ -534,7 +536,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-6.offset#1|2"] = "0",
     ["Cell Projection|cell.*-7.xangle#1"] = "10",
     ["Cell Projection|cell.*-7.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-7.focallength#1"] = "50",
+    ["Cell Projection|cell.*-7.focallength#1"] = "150",
     ["Cell Projection|cell.*-7.spacing#1|1"] = "18.375",
     ["Cell Projection|cell.*-7.spacing#1|2"] = "0.3",
     ["Cell Projection|cell.*-7.scale#1|1"] = "0.405",
@@ -543,7 +545,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-7.offset#1|2"] = "0",
     ["Cell Projection|cell.*-8.xangle#1"] = "10",
     ["Cell Projection|cell.*-8.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-8.focallength#1"] = "50",
+    ["Cell Projection|cell.*-8.focallength#1"] = "150",
     ["Cell Projection|cell.*-8.spacing#1|1"] = "20.7",
     ["Cell Projection|cell.*-8.spacing#1|2"] = "2.7",
     ["Cell Projection|cell.*-8.scale#1|1"] = "0.422",
@@ -552,7 +554,7 @@ S.DEFAULT_CFG = {
     ["Cell Projection|cell.*-8.offset#1|2"] = "0",
     ["Cell Projection|cell.*-9.xangle#1"] = "10",
     ["Cell Projection|cell.*-9.projection#1"] = "perspective",
-    ["Cell Projection|cell.*-9.focallength#1"] = "50",
+    ["Cell Projection|cell.*-9.focallength#1"] = "150",
     ["Cell Projection|cell.*-9.spacing#1|1"] = "23",
     ["Cell Projection|cell.*-9.spacing#1|2"] = "5",
     ["Cell Projection|cell.*-9.scale#1|1"] = "0.46",
@@ -601,6 +603,7 @@ S.DEFAULT_CFG = {
     ["Sliding p1|main.pos#1|2"] = "235",
     ["Sliding p1|main.left#1"] = "3",
     ["Sliding p1|main.projcol#1"] = "3",
+    ["Sliding p1|main.bend#1"] = "2",
     ["Sliding p1|main.right#1"] = "3",
     ["Sliding p1|main.center#1"] = "1",
     ["Sliding p1|down.rows#1"] = "9",
@@ -609,6 +612,7 @@ S.DEFAULT_CFG = {
     ["Sliding p2|main.pos#1|2"] = "235",
     ["Sliding p2|main.left#1"] = "3",
     ["Sliding p2|main.projcol#1"] = "3",
+    ["Sliding p2|main.bend#1"] = "2",
     ["Sliding p2|main.right#1"] = "3",
     ["Sliding p2|main.center#1"] = "1",
     ["Sliding p2|down.rows#1"] = "9",
@@ -768,8 +772,28 @@ S.DEFAULT_CFG = {
     ["Stage select|stage.pos#1|2"] = "454",
 }
 
+-- Cursor start cells, from the screenpack's own [Select Info] defaults:
+-- p1 = 0,0 / p2 = 0,7 / p3 = 3,0 / p4 = 3,7.  The engine reads component 1
+-- as the row (Y) and component 2 as the column (X), and one line is shared by
+-- both panel rows, so each component is stored under its own key.
+do
+    local packStart = {{1, 0, 0}, {2, 0, 7}, {3, 3, 0}, {4, 3, 7}}
+    for _, st in ipairs(packStart) do
+        local n, y, x = st[1], st[2], st[3]
+        for _, sec in ipairs({"p" .. n, "p" .. n .. " off",
+                              "Sliding p" .. n, "Sliding p" .. n .. " off"}) do
+            S.DEFAULT_CFG[sec .. "|cursor.startcell#1|1"] = tostring(y)
+            S.DEFAULT_CFG[sec .. "|cursor.startcell#1|2"] = tostring(x)
+        end
+        for _, sec in ipairs({"Native players", "Native players off"}) do
+            S.DEFAULT_CFG[sec .. "|p" .. n .. ".cursor.startcell#1|1"] = tostring(y)
+            S.DEFAULT_CFG[sec .. "|p" .. n .. ".cursor.startcell#1|2"] = tostring(x)
+        end
+    end
+end
 
-S.saveToModule = false
+
+S.saveToModule = true
 S.cfgName = "system.def"
 S.nativeDefPath = "data/ikemen1/system.def"
 S.styleList = {"carousel", "sliding", "classic"}
@@ -1663,6 +1687,12 @@ local activeStyle = nil
 -- values until the next restart.
 local appliedMotif = nil
 local f_reapplyOnNewMotif = nil
+-- Cursor start cell reader/writer, injected into the style modules.  Assigned
+-- once ov exists (the values live in the def/preset layer), read by the
+-- modules' init and by the panel after an edit.
+local f_startCellValue
+local f_applyStartCells
+local f_seedPreviewCursors
 -- The stage module is loaded after the styles, so the style records hold the
 -- engine's f_stageMenu/f_selectReset, not the ones it installs.  Applying a
 -- style would hand both back to the engine and the stage carousel would vanish
@@ -1801,14 +1831,27 @@ Ntv.f_drawNativeSelectionPreview = function()
         local preview = {
             ref = ref,
             pal = 1,
-            face_anim = player.face.anim,
-            face2_anim = player.face2.anim,
             slotConfirmed = true,
         }
         state.t_selTemp[1] = preview
         state.t_selected[1] = {ref = ref, pal = 1}
         player.face.num = math.max(1, tonumber(faceNum) or 0)
         player.face2.num = math.max(1, tonumber(face2Num) or 0)
+        -- Load the big portrait anim data the engine normally fills in
+        -- via start.f_resetTempData; without face_data/face2_data the
+        -- drawPortraitLayer skips the layer, so portraits never show.
+        if type(start.f_animGet) == "function" then
+            local okA, aData, aAnim = pcall(start.f_animGet, ref, side, 1, player.face, nil, true)
+            if okA and aData ~= nil then
+                preview.face_data = aData
+                preview.face_anim = aAnim or player.face.anim
+            end
+            local okA2, aData2, aAnim2 = pcall(start.f_animGet, ref, side, 1, player.face2, nil, true)
+            if okA2 and aData2 ~= nil then
+                preview.face2_data = aData2
+                preview.face2_anim = aAnim2 or player.face2.anim
+            end
+        end
         local ok = pcall(start.f_drawPortraits, {preview}, side, info, "face", true)
         player.face.num, player.face2.num = faceNum, face2Num
         state.t_selTemp[1], state.t_selected[1] = oldTemp, oldSelected
@@ -1955,216 +1998,9 @@ Ntv.f_drawNativeSelectionPreview = function()
         end
     end
 
-    -- Character select cursor (active) on slot (1,1) so Cursor Scale is visible
-    -- in the panel preview.  Drawn here with animPosDraw because the engine's
-    -- batch list never includes the cursor icon (real select uses f_drawCursor).
-    -- Only when the panel is previewing the native/classic grid (this function
-    -- also runs for carousel/sliding portrait HUD and must not paint an extra
-    -- cursor on top of those styles).
-    do
-        local shown = tostring(cfg and cfg.style or activeStyle or "")
-        if shown ~= "classic" and shown ~= "native" then
-            -- skip cursor for non-native previews
-        else
-        local g = (type(Ntv.f_nativeGeneral) == "function" and Ntv.f_nativeGeneral()) or {}
-        local csx, csy = 1, 1
-        do
-            local csv = g.cursor and g.cursor.scale
-            if type(csv) == "table" then
-                csx = tonumber(csv[1]) or 1
-                csy = tonumber(csv[2]) or tonumber(csv[1]) or 1
-            else
-                csx = tonumber(csv) or 1
-                csy = csx
-            end
-            if csx <= 0 then csx = 1 end
-            if csy <= 0 then csy = 1 end
-            -- same localcoord conversion as the portraits
-            local cn = (type(selectConfigResNorm) == "function") and selectConfigResNorm() or 1
-            if cn > 0 and cn ~= 1 then
-                csx, csy = csx * cn, csy * cn
-            end
-        end
-        -- Grid anchor (lent during preview) + first cell coordinates.
-        local anchorX, anchorY = 0, 0
-        if type(info.pos) == "table" then
-            anchorX = tonumber(info.pos[1]) or 0
-            anchorY = tonumber(info.pos[2]) or 0
-        else
-            local players = (type(Ntv.f_nativePlayers) == "function" and Ntv.f_nativePlayers()) or nil
-            local pos = type(players) == "table" and players.main and players.main.pos or nil
-            if type(pos) == "table" then
-                anchorX = tonumber(pos[1]) or 0
-                anchorY = tonumber(pos[2]) or 0
-            end
-        end
-        local cellX, cellY, found = 0, 0, false
-        local cellCol, cellRow = 0, 0
-        if type(grid) == "table" then
-            for r = 1, #grid do
-                local row = grid[r]
-                if type(row) == "table" then
-                    for c = 1, #row do
-                        local cell = row[c]
-                        if type(cell) == "table" then
-                            local cx = tonumber(cell.x)
-                            local cy = tonumber(cell.y)
-                            if cx ~= nil and cy ~= nil then
-                                cellX, cellY, found = cx, cy, true
-                                cellCol, cellRow = c - 1, r - 1
-                                break
-                            end
-                        end
-                    end
-                end
-                if found then break end
-            end
-        end
-        local baseX = anchorX + (found and cellX or 0)
-        local baseY = anchorY + (found and cellY or 0)
-        local projected = (cfg and cfg.cellProjection ~= false)
-        for side = 1, 2 do
-            local anim = nil
-            local params = nil
-            local player = info["p" .. side]
-            local cur = type(player) == "table" and player.cursor or nil
-            local active = type(cur) == "table" and cur.active or nil
-            if type(active) == "table" then
-                if type(active.default) == "table" and active.default.AnimData ~= nil then
-                    anim = active.default.AnimData
-                    params = active.default
-                elseif active.AnimData ~= nil then
-                    anim = active.AnimData
-                    params = active
-                end
-            end
-            if anim == nil then
-                local d = info["p" .. side .. "_cursor_active_data"]
-                if type(d) == "table" then
-                    params = d.default or d
-                    anim = (type(params) == "table" and params.AnimData) or d.AnimData
-                    if anim == nil and type(d.default) == "table" then
-                        anim = d.default.AnimData
-                    end
-                end
-            end
-            if anim == nil and type(player) == "table" then
-                -- some packs keep the materialized anim on the flat key
-                local flat = info["p" .. side .. "_cursor_active"]
-                if type(flat) == "table" then
-                    anim = flat.AnimData or (type(flat.default) == "table" and flat.default.AnimData) or flat
-                    if params == nil then params = flat.default or flat end
-                end
-            end
-            if anim == nil and type(start) == "table" and type(start.f_getCursorData) == "function" then
-                local okCd, pData = pcall(start.f_getCursorData, side)
-                if okCd and type(pData) == "table" and type(pData.cursor) == "table" then
-                    local st = pData.cursor.active
-                    if type(st) == "table" then
-                        params = st.default or st
-                        if type(params) == "table" then
-                            anim = params.AnimData
-                        end
-                    end
-                end
-            end
-            if anim == nil and type(start) == "table" and type(start.f_getCursor) == "function" then
-                local okGc, got = pcall(start.f_getCursor, side, "active")
-                if okGc and type(got) == "table" then
-                    params = got.default or got
-                    if type(params) == "table" then anim = params.AnimData or anim end
-                elseif okGc and got ~= nil then
-                    anim = got
-                end
-            end
-            if anim ~= nil then
-                -- base cursor scale from motif/params, multiplied by menu Cursor Scale
-                local bsx, bsy = 1, 1
-                if type(params) == "table" and type(params.scale) == "table" then
-                    bsx = tonumber(params.scale[1]) or 1
-                    bsy = tonumber(params.scale[2]) or tonumber(params.scale[1]) or 1
-                elseif type(params) == "table" and params.scale ~= nil then
-                    bsx = tonumber(params.scale) or 1
-                    bsy = bsx
-                end
-                local offx, offy = 0, 0
-                if type(params) == "table" then
-                    local off = params.offset or params.pos
-                    if type(off) == "table" then
-                        offx = tonumber(off[1]) or 0
-                        offy = tonumber(off[2]) or 0
-                    end
-                end
-                local drawX, drawY = baseX + offx, baseY + offy
-
-                local sx, sy
-                if cfg and cfg.cellProjection == false then
-                    -- OFF: the pack's cursor pair is not read; the panel's
-                    -- Cursor scale is the whole base, both axes.
-                    sx, sy = csx, csy
-                else
-                    sx, sy = bsx * csx, bsy * csy
-                end
-                local xshear, angle, xangle, yangle, proj, focal = 0, 0, 0, 0, 0, 0
-                if projected and type(Xf) == "table" and type(Xf.getCellTransform) == "function" then
-                    local tc, tr = cellCol, cellRow
-                    local function nval(v, d) v = tonumber(v); if v == nil then return d or 0 end; return v end
-                    xshear = nval(Xf.getCellTransform(tc, tr, "xshear", type(params)=="table" and params.xshear or 0), 0)
-                    angle  = nval(Xf.getCellTransform(tc, tr, "angle",  type(params)=="table" and params.angle or 0), 0)
-                    xangle = nval(Xf.getCellTransform(tc, tr, "xangle", type(params)=="table" and params.xangle or 0), 0)
-                    yangle = nval(Xf.getCellTransform(tc, tr, "yangle", type(params)=="table" and params.yangle or 0), 0)
-                    proj   = nval(Xf.getCellTransform(tc, tr, "projection", type(params)=="table" and params.projection or 0), 0)
-                    focal  = nval(Xf.getCellTransform(tc, tr, "focallength", type(params)=="table" and params.focallength or 0), 0)
-                    local cscale = Xf.getCellTransform(tc, tr, "scale", nil)
-                    if type(cscale) == "table" then
-                        -- getCellTransform REPLACES the base scale when the
-                        -- pack defines cell.*-N.scale (the real select cursor
-                        -- does exactly that).  Multiplying kept the motif's
-                        -- 0.25 base as well, leaving the panel cursor 4x too
-                        -- small.  Only the menu Cursor Scale is extra here.
-                        sx = (tonumber(cscale[1]) or 1) * csx
-                        sy = (tonumber(cscale[2]) or tonumber(cscale[1]) or 1) * csy
-                    elseif cscale ~= nil then
-                        local s1 = tonumber(cscale) or 1
-                        sx, sy = s1 * csx, s1 * csy
-                    end
-                elseif type(params) == "table" then
-                    xshear = tonumber(params.xshear) or 0
-                    angle  = tonumber(params.angle) or 0
-                    xangle = tonumber(params.xangle) or 0
-                    yangle = tonumber(params.yangle) or 0
-                    proj   = tonumber(params.projection) or 0
-                    focal  = tonumber(params.focallength) or 0
-                end
-
-                -- the real select cursor gets this same compensation through
-                -- the getCellTransform wrapper; the panel draws it directly,
-                -- so apply it here as well or the box height will not match
-                if cfg.cellProjection ~= false and type(S.nativeVComp) == "function" then
-                    local fake = {scale = {sx, sy}, projection = proj,
-                        xangle = xangle, focallength = focal, y = drawY}
-                    pcall(S.nativeVComp, fake)
-                    if type(fake.scale) == "table" then sx, sy = fake.scale[1], fake.scale[2] end
-                end
-
-                pcall(animSetScale, anim, sx, sy)
-                if type(animSetXShear) == "function" then pcall(animSetXShear, anim, xshear) end
-                if type(animSetAngle) == "function" then pcall(animSetAngle, anim, angle) end
-                if type(animSetXAngle) == "function" then pcall(animSetXAngle, anim, xangle) end
-                if type(animSetYAngle) == "function" then pcall(animSetYAngle, anim, yangle) end
-                if type(animSetProjection) == "function" then pcall(animSetProjection, anim, proj) end
-                if type(animSetFocalLength) == "function" then pcall(animSetFocalLength, anim, focal) end
-                pcall(animUpdate, anim)
-                if type(main) == "table" and type(main.f_animPosDraw) == "function" then
-                    pcall(main.f_animPosDraw, anim, drawX, drawY, 1)
-                else
-                    pcall(animSetPos, anim, drawX, drawY)
-                    pcall(animDraw, anim)
-                end
-            end
-        end
-        end -- classic/native only
-    end
+    -- Cursor icons are drawn by f_buildNativeDrawList (S.inPreview): P1..P4 on
+    -- the cell their cursor start cell points at.  The old extra P1/P2 draw
+    -- here stacked a second pair on cell (0,0); removed to avoid duplicates.
 end
 Env.f_probeEnv = function()
     if Env.envCompile ~= nil then return Env.envCompile ~= false end
@@ -2517,6 +2353,13 @@ local function f_loadStyle(name, path, section)
     env.getCellSpacing = Xf.getCellSpacing
     env.getCellOffset = Xf.getCellOffset
     env.getCellSkip = Xf.getCellSkip
+    -- Cursor start cell for THIS module's style and projection state, as
+    -- (row, column).  The modules' initialisers seed their own cursor tables
+    -- with it; the engine's startcell only covers the screenpack grid.
+    env.selectConfigStartCell = function(side)
+        if type(f_startCellValue) ~= "function" then return 0, 0 end
+        return f_startCellValue(name, side)
+    end
     env.getCellFacing = Xf.getCellFacing
     env.getCellProjGen = Xf.getCellProjGen
     -- The engine reports a Go-side panic as the bare string "runtime error:
@@ -2687,6 +2530,10 @@ local function f_flattenCursor(name)
             -- fake one in the batch on the real screen (only in the panel
             -- preview).  Suppressing it here left the select screen with no
             -- P1/P2 cursor at all.
+            -- While the panel previews Native it paints its own P1..P4 cursors,
+            -- so the engine's ones would be duplicates (and they do not follow
+            -- the panel's start-cell edits).  Hide them only for that preview.
+            if S.panelOpen and cfg.style == "classic" then return end
             cursorFlat = cursorFlat + 1
             S.cursorEngineDraw = (S.cursorEngineDraw or 0) + 1
             local keepGrid = nil
@@ -2794,6 +2641,8 @@ local function f_applyStyle(name)
     end
     -- the style just installed its own cursor draw: keep the icon flat
     f_flattenCursors()
+    -- the start cell belongs to the style that was just applied
+    if type(f_applyStartCells) == "function" then pcall(f_applyStartCells) end
     appliedMotif = motif
 
     dbg("style -> " .. name)
@@ -3541,6 +3390,14 @@ local function f_nativePreviewSig()
     add(info and info.pos)
     add(info and info.rows)
     add(info and info.columns)
+    -- The preview's fake cursors sit on the start cells: a change there has to
+    -- throw the cached list away or the old cursors stay on screen.
+    if type(f_startCellValue) == "function" then
+        for side = 1, 4 do
+            local sy, sx = f_startCellValue("classic", side)
+            parts[#parts + 1] = tostring(sy) .. "," .. tostring(sx)
+        end
+    end
     return table.concat(parts, "|")
 end
 
@@ -3642,6 +3499,7 @@ local function f_drawPreview()
             -- preview frame (charSelectInitalize may have run before the roster
             -- existed).
             if name == "carousel" then pcall(f_warmStyle, "carousel") end
+            if name == "sliding" then pcall(f_warmStyle, "sliding") end
             -- The fake cursor at slot (1,1) is only for this panel preview; on
             -- the real select screen the engine must draw the P1/P2 cursor at
             -- the cell it is actually on.
@@ -3704,9 +3562,16 @@ local function f_warmStyle(name)
     local force = (activeStyle == "classic" and name ~= "classic")
     -- A carousel built once before the roster/newline table was ready keeps a
     -- single-row grid forever, and the early return below would never fix it.
-    -- A select.def with newline groups always has more than one row, so that
-    -- state must force a rebuild.
-    if name == "carousel" and (rows == nil or rows <= 1) then force = true end
+    -- Force ONE rebuild per roster size: a pack without newlines legitimately
+    -- has one row, and forcing on every frame would rebuild it at 60 fps.
+    if name == "carousel" and (rows == nil or rows <= 1) then
+        local key = (type(main) == "table" and type(main.t_selGrid) == "table")
+            and #main.t_selGrid or 0
+        if key > 0 and S.carWarmForceKey ~= key then
+            S.carWarmForceKey = key
+            force = true
+        end
+    end
     if rows ~= nil and rows > 0 and not force then return end
     if type(main.t_selGrid) ~= "table" or #main.t_selGrid == 0 then return end
     local keepSel, keepSlot = start.f_selGrid, start.f_slotSelected
@@ -5568,48 +5433,27 @@ Ntv.f_nativeDrawList = function()
     -- Engine updateDrawList does not put the cursor in the batch (the real
     -- select draws it via f_drawCursor).  The panel preview only batchDraws
     -- this list, so without an explicit cursor item the icon never shows
-    -- behind the settings.  Place P1/P2 active cursors on slot (1,1) of the
-    -- native grid (first column, first row) so Cursor Scale is visible for
-    -- both Cell Projection ON and OFF.
+    -- behind the settings.  Draw P1..P4 active cursors, each on the cell its
+    -- cursor start cell points at, so Cursor Scale and the start cell rows can
+    -- be checked for all four players in both Cell Projection states.
     -- Scale is applied here (not via the isCursor loop above) so we do not
     -- double-multiply when the same AnimData is already in cursorAnims.
     -- Panel preview only: on the real screen the engine's f_drawCursor handles
-    -- the cursor (it knows the selected cell), and a fake one here would draw
-    -- on top of slot (1,1) instead.
+    -- the active players' cursors.
     if S.inPreview then
     do
         local grid = (type(start) == "table" and type(start.t_grid) == "table") and start.t_grid or nil
-        local cell11 = nil
-        if type(grid) == "table" then
-            for r = 1, #grid do
-                local row = grid[r]
-                if type(row) == "table" then
-                    for c = 1, #row do
-                        local cell = row[c]
-                        if type(cell) == "table" and (cell.x ~= nil or cell.y ~= nil) then
-                            cell11 = cell
-                            break
-                        end
-                    end
-                end
-                if cell11 ~= nil then break end
-            end
-            if cell11 == nil and type(grid[1]) == "table" then cell11 = grid[1][1] end
-        end
-        local baseX = (type(cell11) == "table" and tonumber(cell11.x)) or 0
-        local baseY = (type(cell11) == "table" and tonumber(cell11.y)) or 0
-        -- Prefer the style's main.pos when the grid has no coordinates yet
-        if baseX == 0 and baseY == 0 then
-            local players = (type(Ntv.f_nativePlayers) == "function" and Ntv.f_nativePlayers()) or nil
-            local pos = type(players) == "table" and players.main and players.main.pos or nil
-            if type(pos) == "table" then
-                baseX = tonumber(pos[1]) or 0
-                baseY = tonumber(pos[2]) or 0
-            end
+        local function gridCell(cx, cy)
+            if type(grid) ~= "table" then return nil end
+            local row = grid[(cy or 0) + 1]
+            if type(row) ~= "table" then return nil end
+            return row[(cx or 0) + 1]
         end
         local si = (type(motif) == "table") and motif.select_info or nil
         if type(si) == "table" then
-            for side = 1, 2 do
+            -- P1..P4: every player cursor is previewed on the cell its start
+            -- cell points at, not all stacked on (1,1).
+            for side = 1, 4 do
                 local anim, params = nil, nil
                 local p = si['p' .. side]
                 local cur = type(p) == "table" and p.cursor or nil
@@ -5646,21 +5490,57 @@ Ntv.f_nativeDrawList = function()
                         ox = tonumber(off[1]) or 0
                         oy = tonumber(off[2]) or 0
                     end
+                    -- This side's start cell, clamped to the native grid.
+                    local cy, cx = f_startCellValue("classic", side)
+                    local rowsN = (type(grid) == "table") and #grid
+                        or (tonumber(si.rows) or 1)
+                    local colsN = (type(grid) == "table" and type(grid[1]) == "table")
+                        and #grid[1] or (tonumber(si.columns) or 1)
+                    cx = math.max(0, math.min(colsN - 1, tonumber(cx) or 0))
+                    cy = math.max(0, math.min(rowsN - 1, tonumber(cy) or 0))
+                    local cell = gridCell(cx, cy)
+                    -- Grid cells carry coordinates RELATIVE to [Select Info] pos,
+                    -- exactly like the engine's own draw items, so the position
+                    -- has to be added here too.  Without it the fake cursors
+                    -- landed at the top-left of the screen instead of on the
+                    -- roster block.
+                    local pos = type(si.pos) == "table" and si.pos or nil
+                    local posX = tonumber(pos and pos[1]) or 0
+                    local posY = tonumber(pos and pos[2]) or 0
+                    local baseX = posX + ((type(cell) == "table" and tonumber(cell.x)) or 0)
+                    local baseY = posY + ((type(cell) == "table" and tonumber(cell.y)) or 0)
+                    -- Prefer the style's main.pos when the grid has no coordinates yet
+                    if type(cell) ~= "table" then
+                        local players = (type(Ntv.f_nativePlayers) == "function" and Ntv.f_nativePlayers()) or nil
+                        local mpos = type(players) == "table" and players.main and players.main.pos or nil
+                        if type(mpos) == "table" then
+                            baseX = tonumber(mpos[1]) or 0
+                            baseY = tonumber(mpos[2]) or 0
+                        end
+                    end
+                    -- Cell transform of THIS cell, the same fields the engine
+                    -- hands to f_drawCursor: a projected slot must tilt the
+                    -- preview cursor too (it used to stay flat on xangle 0).
+                    local projOn = cfg.cellProjection ~= false
+                    local function cellT(key, default)
+                        if not projOn or type(Xf) ~= "table"
+                           or type(Xf.getCellTransform) ~= "function" then
+                            return default
+                        end
+                        return Xf.getCellTransform(cx, cy, key, default)
+                    end
                     -- With projection ON the cell.*-N scale replaces the motif's
                     -- base cursor scale (that is what the real select does).
                     -- Keeping both made this preview cursor 4x too small.
                     local sx, sy
-                    if cfg.cellProjection == false then
+                    if not projOn then
                         -- OFF: the pack's own cursor pair is never read; the
                         -- panel's Cursor scale is the whole base (already
                         -- localcoord converted), on both axes.
                         sx, sy = ntvCursorScaleX, ntvCursorScaleY
                     else
                         sx, sy = bsx * ntvCursorScaleX, bsy * ntvCursorScaleY
-                    end
-                    if cfg.cellProjection ~= false and type(Xf) == "table"
-                       and type(Xf.getCellTransform) == "function" then
-                        local cscale = Xf.getCellTransform(0, 0, "scale", nil)
+                        local cscale = cellT("scale", nil)
                         if type(cscale) == "table" then
                             sx = (tonumber(cscale[1]) or 1) * ntvCursorScaleX
                             sy = (tonumber(cscale[2]) or tonumber(cscale[1]) or 1) * ntvCursorScaleY
@@ -5669,18 +5549,22 @@ Ntv.f_nativeDrawList = function()
                             sx, sy = s1 * ntvCursorScaleX, s1 * ntvCursorScaleY
                         end
                     end
+                    local facing = 1
+                    if projOn and type(Xf) == "table" and type(Xf.getCellFacing) == "function" then
+                        facing = tonumber(Xf.getCellFacing(1, cx, cy)) or 1
+                    end
                     list[#list + 1] = {
                         anim = anim,
                         x = baseX + ox,
                         y = baseY + oy,
-                        facing = 1,
+                        facing = facing,
                         scale = {sx, sy},
-                        xshear = 0,
-                        angle = 0,
-                        xangle = 0,
-                        yangle = 0,
-                        projection = 0,
-                        focallength = 0,
+                        xshear = tonumber(cellT("xshear", 0)) or 0,
+                        angle = tonumber(cellT("angle", 0)) or 0,
+                        xangle = tonumber(cellT("xangle", 0)) or 0,
+                        yangle = tonumber(cellT("yangle", 0)) or 0,
+                        projection = tonumber(cellT("projection", 0)) or 0,
+                        focallength = tonumber(cellT("focallength", 0)) or 0,
                     }
                 end
             end
@@ -5935,6 +5819,59 @@ local function f_generalRows(style)
         row("cellSizeY", "Cell Size Y:", {"general", "cellSize", 2}, "cell.size", 2, -100, 100, 1),
 
     }
+    -- Cursor start cell.  The screenpack writes ONE line, p1.cursor.startcell =
+    -- 0, 0, and the engine reads component 1 as the row (Y) and component 2 as
+    -- the column (X).  The panel edits the two components as separate rows:
+    -- each row writes its own component of that same line, so X and Y stay
+    -- independent.  P3/P4 exist because coop can use four cursors.
+    -- Carousel and sliding park the cursor in the slot itself (0,0 / centre),
+    -- so the start-cell rows only exist for the native grid.
+    if style == "native" then
+        local startRows = {}
+        local packStart = {{1, 0, 0}, {2, 0, 7}, {3, 3, 0}, {4, 3, 7}}
+        for _, st in ipairs(packStart) do
+            local sideNo = st[1]
+            -- X first (component 2), then Y (component 1), matching the labels
+            for _, comp in ipairs({2, 1}) do
+                local label = "P" .. sideNo .. " cursor start cell "
+                    .. ((comp == 2) and "X:" or "Y:")
+                local onSection, offSection, key
+                if style == "sliding" then
+                    onSection = "Sliding p" .. sideNo
+                    offSection = "Sliding p" .. sideNo .. " off"
+                    key = "cursor.startcell"
+                elseif style == "native" then
+                    onSection, offSection = "Native players", "Native players off"
+                    key = "p" .. sideNo .. ".cursor.startcell"
+                else
+                    onSection, offSection = "p" .. sideNo, "p" .. sideNo .. " off"
+                    key = "cursor.startcell"
+                end
+                local liveOn, liveOff
+                if style == "native" then
+                    liveOn = {"players", "p" .. sideNo, "cursor", "startcell", comp}
+                    liveOff = {"playersOff", "p" .. sideNo, "cursor", "startcell", comp}
+                else
+                    liveOn = {"p" .. sideNo, "cursor", "startcell", comp}
+                    liveOff = {"p" .. sideNo .. "Off", "cursor", "startcell", comp}
+                end
+                local r = f_numRow(prefix .. "start" .. sideNo .. ((comp == 2) and "x" or "y"),
+                    label,
+                    {liveOn},
+                    {{section = onSection, key = key, comp = comp}},
+                    0, 99, 1, rowStyle)
+                r.liveOff = {liveOff}
+                r.defOff = {{section = offSection, key = key, comp = comp}}
+                -- shown before the first edit even in def-write mode, where
+                -- there is no preset to fall back to
+                r.default = (comp == 1) and st[2] or st[3]
+                r.startCell = true
+                startRows[#startRows + 1] = r
+            end
+        end
+        -- right below "Cursor Scale Y" (rows 1 and 2 are scale X/Y)
+        for i = #startRows, 1, -1 do table.insert(rows, 3, startRows[i]) end
+    end
     -- Empty-cell behaviour: four separate variables (ON/OFF per style).
     if style == "sliding" then
         rows[#rows + 1] = {
@@ -5956,24 +5893,21 @@ local function f_generalRows(style)
     end
     -- Sliding only: the fine per-player X nudge for the cursor icon.  projOnly
     -- hides it while Cell Projection is OFF (the flat cursor is already right).
+    -- Kept AFTER the start-cell rows so those stay right below Cursor Scale Y.
     if style == "sliding" then
-        table.insert(rows, 3, f_numRow("sl_p1_cursorx", "P1 cursor offset X:",
+        local at = 3
+        for i, r in ipairs(rows) do
+            if type(r) == "table" and r.startCell == true then at = i + 1 end
+        end
+        table.insert(rows, at, f_numRow("sl_p1_cursorx", "P1 cursor offset X:",
             {{"p1", "cursor", "pos", "x", 1}},
             {{section = "Sliding p1", key = "cursor.pos.x"}}, -500, 500, 1, "sliding", true))
-        table.insert(rows, 4, f_numRow("sl_p2_cursorx", "P2 cursor offset X:",
+        table.insert(rows, at + 1, f_numRow("sl_p2_cursorx", "P2 cursor offset X:",
             {{"p2", "cursor", "pos", "x", 1}},
             {{section = "Sliding p2", key = "cursor.pos.x"}}, -500, 500, 1, "sliding", true))
     end
-    -- Fan bend factor: carousel uses [General] bend, sliding uses
-    -- [Sliding general] projection.bend (same live table field).  Native has no
-    -- hinge, so it has no row.
-    if style == "carousel" then
-        rows[#rows + 1] = row("bend", "Projection bend:", {"general", "bend"},
-            "bend", nil, 0, 2, 0.1, nil, true)
-    elseif style == "sliding" then
-        rows[#rows + 1] = row("bend", "Projection bend:", {"general", "bend"},
-            "projection.bend", nil, 0, 2, 0.1, nil, true)
-    end
+    -- Fan bend is now per player (P1/P2 rows in the carousel/sliding player
+    -- lists), so there is no shared row here.  Native has no hinge.
     rows[#rows + 1] = row("spacing", "Spacing:", {"general", "spacing"}, "spacing",
         nil, -1000, 1000, 1)
     return rows
@@ -6041,6 +5975,21 @@ local function f_slidingPlayerRows()
             projOnly = true,
         }
     end
+    local function projSide(side, label)
+        local bend = f_numRow("sl_" .. side .. "_bend", label .. " Projection bend:",
+            {{side, "main", "bend"}},
+            {{section = "Sliding " .. side, key = "main.bend"}},
+            -10, 10, 0.1, "sliding", true)
+        local col = f_numRow("sl_" .. side .. "_projcol", label .. " Projection anchor column:",
+            {{side, "main", "projcol"}},
+            {{section = "Sliding " .. side, key = "main.projcol"}},
+            -30, 30, 1, "sliding", true)
+        col.liveOff = {{side .. "Off", "main", "projcol"}}
+        col.defOff = {{section = "Sliding " .. side .. " off", key = "main.projcol"}}
+        return bend, col
+    end
+    local p1Bend, p1Col = projSide("p1", "P1")
+    local p2Bend, p2Col = projSide("p2", "P2")
     local rows = {
         -- Which way the list grows.  DOWN keeps the pane width and brings rows
         -- in as the cursor walks down; RIGHT keeps the pane height and brings
@@ -6063,11 +6012,10 @@ local function f_slidingPlayerRows()
         shared("right", "Right columns number:", {"main", "right"}, "main.right", 0, 30),
         -- Cell Size lives in [Sliding general] (shared by both players), not per-side.
         -- Added via f_generalRows("sliding") below.
-        -- Projection anchor column: per-side, ON/OFF separate.  projOnly so the
-        -- row is hidden while Cell Projection is OFF -- the flat pane has no
-        -- projection column to pin around.
-        row("projcol", "Projection anchor column:", {{"p1", "main", "projcol"}, {"p2", "main", "projcol"}},
-            {{section = "Sliding p1", key = "main.projcol"}, {section = "Sliding p2", key = "main.projcol"}}, -30, 30),
+        -- Per-player projection tuning: P1 bend, P1 anchor column, then P2
+        -- bend, P2 anchor column.  projOnly hides them while Cell Projection is
+        -- OFF (a flat pane has no skew and no projection column to pin around).
+        p1Bend, p1Col, p2Bend, p2Col,
         -- ON: the two counts are measured from the pack's flat (no-skew) column
         -- instead of from main.pos, so an equal split is symmetric and the flat
         -- column never slides when the counts change
@@ -6076,14 +6024,6 @@ local function f_slidingPlayerRows()
     -- Cell Size rows already carry their OFF targets from f_generalRows("sliding").
     -- Do NOT index rows[#rows-N] here: that hit Left/Right columns and made
     -- "Right columns number" write into cell.size component 2 (Cell Size Y).
-    -- projcol ON/OFF separate per side
-    local pcX = rows[#rows - 1]
-    pcX.liveOff = {{"p1Off", "main", "projcol"}, {"p2Off", "main", "projcol"}}
-    pcX.defOff = {{section = "Sliding p1 off", key = "main.projcol"}, {section = "Sliding p2 off", key = "main.projcol"}}
-    -- projcol is hidden when Cell Projection is OFF
-    for _, r in ipairs(rows) do
-        if r.k == "sl_projcol" then r.projOnly = true end
-    end
 
     return rows
 end
@@ -6218,17 +6158,25 @@ do
     basic[#basic + 1] = f_numRow("sply", "Gap left Y:", {{"spacing", "left", 2}}, {{section = "spacing", key = "left", comp = 2}})
     basic[#basic + 1] = f_numRow("sprx", "Gap right X:", {{"spacing", "right", 1}}, {{section = "spacing", key = "right", comp = 1}})
     basic[#basic + 1] = f_numRow("spry", "Gap right Y:", {{"spacing", "right", 2}}, {{section = "spacing", key = "right", comp = 2}})
-    -- Shared projection controls (apply to both players).  Kept in "Players"
-    -- (shared category) instead of per-player P1/P2.
+    -- Per-player projection controls: P1 bend, P1 anchor column, then P2
+    -- bend, P2 anchor column.  projOnly hides them while Cell Projection is OFF.
     do
-        local r = f_numRow("car_projcol", "Projection anchor column:",
-            {{"p1", "main", "projcol"}, {"p2", "main", "projcol"}},
-            {{section = "p1", key = "main.projcol"}, {section = "p2", key = "main.projcol"}},
-            -30, 30, 1, "carousel", true)
-        r.liveOff = {{"p1Off", "main", "projcol"}, {"p2Off", "main", "projcol"}}
-        r.defOff = {{section = "p1 off", key = "main.projcol"}, {section = "p2 off", key = "main.projcol"}}
-        r.projOnly = true
-        basic[#basic + 1] = r
+        local function carProjSide(side, label)
+            local bend = f_numRow("car_" .. side .. "_bend", label .. " Projection bend:",
+                {{side, "main", "bend"}},
+                {{section = side, key = "main.bend"}},
+                -10, 10, 0.1, "carousel", true)
+            basic[#basic + 1] = bend
+            local col = f_numRow("car_" .. side .. "_projcol", label .. " Projection anchor column:",
+                {{side, "main", "projcol"}},
+                {{section = side, key = "main.projcol"}},
+                -30, 30, 1, "carousel", true)
+            col.liveOff = {{side .. "Off", "main", "projcol"}}
+            col.defOff = {{section = side .. " off", key = "main.projcol"}}
+            basic[#basic + 1] = col
+        end
+        carProjSide("p1", "P1")
+        carProjSide("p2", "P2")
     end
     do
         local r = {
@@ -6845,6 +6793,98 @@ ov.text = function(tg)
     return nil
 end
 
+-- Cursor start cell helpers.  pN.cursor.startcell is ONE line with two
+-- components, so X and Y are two independent panel rows over the same line.
+-- Component 1 is the row (Y) and component 2 the column (X): that is how the
+-- engine reads them (start.lua: startcell[1] -> selY, [2] -> selX).
+local function f_startCellTgts(style, side, comp)
+    local onSection, offSection, key
+    if style == "sliding" then
+        onSection = "Sliding p" .. side
+        offSection = "Sliding p" .. side .. " off"
+        key = "cursor.startcell"
+    elseif style == "classic" then
+        onSection, offSection = "Native players", "Native players off"
+        key = "p" .. side .. ".cursor.startcell"
+    else
+        onSection, offSection = "p" .. side, "p" .. side .. " off"
+        key = "cursor.startcell"
+    end
+    local sec = (f_cellProjFor(style) == false) and offSection or onSection
+    return {section = sec, key = key, comp = comp}
+end
+
+local function f_startCellComp(style, side, comp)
+    local tg = f_startCellTgts(style, side, comp)
+    local text = ov.text(tg)
+    if text == nil then text = Ntv.CD.f_carDefRead(tg) end
+    if text == nil then
+        local vals = type(f_presetValues) == "function"
+            and f_presetValues(f_packSelected(), cfg.preset) or nil
+        text = f_presetGet(vals, ov.key(tg))
+    end
+    if text == nil and type(S.DEFAULT_CFG) == "table" then
+        text = f_presetGet(S.DEFAULT_CFG, ov.key(tg))
+    end
+    return tonumber(text)
+end
+
+f_startCellValue = function(style, side)
+    local y = f_startCellComp(style, side, 1) or 0
+    local x = f_startCellComp(style, side, 2) or 0
+    return y, x
+end
+
+-- Push the configured start cells onto the engine's motif (p1..p4).  The
+-- engine reads them when the select screen is (re)entered; writing them here
+-- keeps the motif in sync the moment the panel changes something.
+f_applyStartCells = function()
+    if type(motif) ~= "table" or type(motif.select_info) ~= "table" then return end
+    local style = f_customStyle()
+    for side = 1, 4 do
+        local y, x = f_startCellValue(style, side)
+        local pi = motif.select_info["p" .. side]
+        if type(pi) == "table" then
+            if type(pi.cursor) ~= "table" then pi.cursor = {} end
+            if type(pi.cursor.startcell) ~= "table" then pi.cursor.startcell = {0, 0} end
+            pi.cursor.startcell[1] = y
+            pi.cursor.startcell[2] = x
+        end
+    end
+end
+
+-- Park the preview's cursors on the configured start cells.  The engine draws
+-- P1/P2 from start.c, so editing a start cell row has to move start.c too --
+-- writing only the motif left those two stuck where the panel opened.  The
+-- carousel/sliding modules own extra cursor state, so their initialiser is
+-- re-run instead of poking start.c by hand.
+f_seedPreviewCursors = function()
+    if type(start) ~= "table" or type(start.c) ~= "table" then return end
+    local shown = (type(f_styleShown) == "function" and f_styleShown())
+        or cfg.style or selectScreenStyle or "classic"
+    if shown == "sliding" and type(charSelectInitalize) == "function" then
+        charSelectInitalize()
+    elseif shown == "carousel" then
+        local crec = styles.carousel
+        if crec ~= nil and crec.ok == true and type(crec.initFn) == "function" then
+            pcall(crec.initFn)
+        end
+    elseif shown == "classic" and type(motif) == "table"
+           and type(motif.select_info) == "table" then
+        local colsN = tonumber(motif.select_info.columns) or 1
+        local rowsN = tonumber(motif.select_info.rows) or 1
+        for side = 1, 4 do
+            local sy, sx = f_startCellValue("classic", side)
+            local c = start.c[side]
+            if type(c) == "table" then
+                c.selY = math.min(sy, math.max(0, rowsN - 1))
+                c.selX = math.min(sx, math.max(0, colsN - 1))
+                c.cell = c.selX + colsN * c.selY
+            end
+        end
+    end
+end
+
 -- "Show empty boxes" / "Move over empty boxes" are [Select Info] keys for the
 -- engine, while the panel keeps the Native values in its own [Native general]
 -- block (the OFF projection set inherits the ON line when its own is missing).
@@ -7103,6 +7143,7 @@ local function f_applyPresetValues(oldVals)
     -- A preset can carry a different Native projection value: rebuild Native
     -- with its own switch before the next preview draws it.
     f_nativeResyncOwnProjection()
+    if type(f_applyStartCells) == "function" then pcall(f_applyStartCells) end
     f_bootLog("FRESH done")
 
     local changed, n = {}, 0
@@ -7427,6 +7468,12 @@ Menu.f_carApplyN = function(row, val)
         pcall(f_saveCfgJson)
     end
     if row.style == "classic" then Ntv.f_nativeSync() end
+    -- a start-cell row writes one component of a shared line; push the pair
+    -- onto the motif so the engine reads the new value on its next init
+    if row.startCell == true then
+        if type(f_applyStartCells) == "function" then pcall(f_applyStartCells) end
+        if type(f_seedPreviewCursors) == "function" then pcall(f_seedPreviewCursors) end
+    end
     -- carousel/sliding edits must also refresh the live motif + overrides so
     -- the preview (and the select screen) pick them up without a reload
     if row.style == "carousel" or row.style == "sliding" then
@@ -8234,6 +8281,9 @@ function panel.f_stepStyle(dir)
     -- Native's cached grid must follow NATIVE's projection, not the style we
     -- were just editing (otherwise its column count and cursor clamp leak).
     f_nativeResyncOwnProjection()
+    if type(f_applyStartCells) == "function" then pcall(f_applyStartCells) end
+    -- the preview cursors belong to the style being shown now
+    if type(f_seedPreviewCursors) == "function" then pcall(f_seedPreviewCursors) end
     f_setCfg("select.style", cfg.style)
     local cat = f_customCat()
     if cat ~= nil then
@@ -8486,6 +8536,8 @@ end
 -- The dim layer behind the rows used to cover just the option box; now it
 -- covers the whole screen (default Lua space, symmetric overscan).
 local panelOverlay = nil
+-- Opaque wipe drawn under the select background (see panel.f_frame).
+local panelWipe = nil
 local function f_drawOverlay(sec)
     if type(rectNew) ~= "function" then return end
     if panelOverlay == nil then
@@ -8550,6 +8602,26 @@ function panel.f_frame(t, item, cursorPosY, moveTxt, sec, bg)
     local cc = sel.bgclearcolor
     if type(cc) == "table" then
         clearColor(cc[1] or 0, cc[2] or 0, cc[3] or 0)
+    end
+    -- The panel loop blocks the engine, so the frame can still hold the last
+    -- select-screen frame (its P1/P2 cursors included) and the select
+    -- background's front layers are not always opaque enough to cover them.
+    -- One opaque full-screen rect under the background wipes anything stale;
+    -- the background is painted over it right after.
+    if type(rectNew) == "function" then
+        if panelWipe == nil then
+            local ok, r = pcall(rectNew)
+            if ok and r ~= nil then panelWipe = r end
+        end
+        if panelWipe ~= nil then
+            pcall(rectSetLayerno, panelWipe, 0)
+            local wc = (type(cc) == "table") and cc or {0, 0, 0}
+            pcall(rectSetColor, panelWipe, wc[1] or 0, wc[2] or 0, wc[3] or 0)
+            if type(rectSetAlpha) == "function" then pcall(rectSetAlpha, panelWipe, 255, 0) end
+            pcall(rectSetWindow, panelWipe, -1000, -1000, 2000, 2000)
+            if type(rectUpdate) == "function" then pcall(rectUpdate, panelWipe) end
+            pcall(rectDraw, panelWipe)
+        end
     end
     bgDraw(sel.BGDef, 0)
     f_drawPreview()
@@ -8627,15 +8699,9 @@ function panel.f_loop()
                 end
             end
         end
-        local shown = (type(f_styleShown) == "function" and f_styleShown())
-            or cfg.style or selectScreenStyle
-        if shown == "sliding" and type(charSelectInitalize) == "function" then
-            -- Global charSelectInitalize is the sliding initializer here:
-            -- resets view (top/left), grid, cursors and slide timers.
-            charSelectInitalize()
-        elseif shown == "carousel" then
-            if type(start) == "table" then start.needUpdateDrawList = true end
-        end
+        -- Put every preview cursor on its configured start cell.  Same call
+        -- after a start cell edit, so P1/P2 follow the rows too.
+        if type(f_seedPreviewCursors) == "function" then pcall(f_seedPreviewCursors) end
     end)
 
     local sel = f_selectBgDef()
@@ -8727,6 +8793,9 @@ function panel.f_loop()
                     f_saveCfg()
                     -- the two states have their own Basic values, spacing included
                     f_nativeResyncOwnProjection()
+                    -- ON/OFF start cells are separate values too
+                    if type(f_applyStartCells) == "function" then pcall(f_applyStartCells) end
+                    if type(f_seedPreviewCursors) == "function" then pcall(f_seedPreviewCursors) end
                     f_snd(sec, "done")
                     t = panel.f_items()
                 elseif name == "restore" then
@@ -8783,6 +8852,8 @@ function panel.f_loop()
                     f_packStore({section = "Select", key = "cellprojection." .. st}, pv)
                     f_saveCfg()
                     f_nativeResyncOwnProjection()
+                    if type(f_applyStartCells) == "function" then pcall(f_applyStartCells) end
+                    if type(f_seedPreviewCursors) == "function" then pcall(f_seedPreviewCursors) end
                     f_snd(sec, "move")
                     t = panel.f_items()
                 else
@@ -9571,7 +9642,7 @@ end
 
 local sideLists = {{"main", "pos"}, {"up", "left"}, {"up", "right"},
 	{"down", "left"}, {"down", "right"}, {"cursor", "pos", "x"}}
-local sideNums = {{"main", "left"}, {"main", "right"}, {"up", "rows"}, {"down", "rows"}}
+local sideNums = {{"main", "left"}, {"main", "right"}, {"main", "bend"}, {"up", "rows"}, {"down", "rows"}}
 
 local function f_normSide(t, on)
 	if t == nil then return f_copy(on) end
@@ -10088,7 +10159,7 @@ if enableCharacterSelect == true then
 	-- tan(angle) is constant for a given xangle; cache it so hundreds of cells
 	-- per frame do not recompute math.tan.
 	carXf.tanCache = carXf.tanCache or {}
-	function carXf:shear(xf, base, ax, mid, sizeX)
+	function carXf:shear(xf, base, ax, mid, sizeX, kSide)
 		if xf == nil or base == nil or ax == nil then return 0 end
 		local ang = f_num(xf.xangle, f_num(base.xangle, 0))
 		local fl = f_num(xf.focal, f_num(base.focallength, 0))
@@ -10102,6 +10173,7 @@ if enableCharacterSelect == true then
 		if lcx <= 0 or lcy <= 0 then return 0 end
 		local g = f_carGeneral()
 		local k = f_num(g and g.bend, 1)
+		if kSide ~= nil then k = f_num(kSide, k) end
 		if k == 0 then return 0 end
 		local ref = lcx
 		if lcx * 3 > lcy * 4 then ref = lcy * 4 / 3 end
@@ -10232,16 +10304,12 @@ if enableCharacterSelect == true then
 	-- (Players category), so read from the canonical side to keep one value.
 	-- If the pack does not name one, fall back to main.left.
 	local function f_carProjCol(s)
-		local shared = f_carSide(1)
-		local sm = shared['main'] or {}
-		local n = f_num(sm['projcol'], nil)
-		if n == nil then
-			local m = s['main'] or {}
-			n = f_num(m['projcol'], nil)
-		end
-		if n ~= nil then return n end
+		-- Per player: P1 and P2 each own main.projcol.  Missing, it follows
+		-- that side's own main.left.
 		local m = s['main'] or {}
-		return f_num(m['left'], f_num(sm['left'], 0))
+		local n = f_num(m['projcol'], nil)
+		if n ~= nil then return n end
+		return f_num(m['left'], 0)
 	end
 
 	local function f_projSlot(side, dRow, dCol)
@@ -10334,6 +10402,20 @@ if enableCharacterSelect == true then
 		}
 		hingeOfSide[side] = hinge
 		return hinge
+	end
+
+	-- Per-player fan bend factor: [p1]/[p2] main.bend, falling back to the
+	-- shared [General] bend when the player key is missing.
+	local function f_carBend(side)
+		local s = f_carSide(side)
+		local m = (type(s) == 'table' and type(s['main']) == 'table') and s['main'] or {}
+		local b = tonumber(m['bend'])
+		if b == nil then
+			local g = f_carGeneral()
+			b = tonumber(type(g) == 'table' and g['bend'] or nil)
+		end
+		if b == nil then b = 1 end
+		return b
 	end
 
 	-- The caller's (x, y) is the flat position, already carrying the slide terms.
@@ -10900,7 +10982,7 @@ if enableCharacterSelect == true then
 				local ax = f_anchorXY(side)
 				local sizeX = f_cellSize()
 				local mid = f_carHinge(side)
-				bend = carXf:shear(e, base, ax, mid, sizeX)
+				bend = carXf:shear(e, base, ax, mid, sizeX, f_carBend(side))
 			end
 			return {
 				facing      = facing,
@@ -11186,6 +11268,37 @@ if enableCharacterSelect == true then
 				hoverCharacters[side][i] = 1
 			end
 		end
+		-- Cursor start cell: pN.cursor.startcell is expressed in the engine's
+		-- grid, while the fan keeps its own hover row/column.  Park the cursor
+		-- on the fan entry whose raw cell matches the configured one.
+		if type(selectConfigStartCell) == "function" then
+			local colsN = tonumber(motif.select_info.columns) or 1
+			for side = 1, 2 do
+				local sy, sx = selectConfigStartCell(side)
+				sy, sx = tonumber(sy) or 0, tonumber(sx) or 0
+				local want = sy * colsN + sx
+				for r = 1, #newGrid do
+					local found = nil
+					for v = 1, #charsInRow[r] do
+						local t = newGrid[r][charsInRow[r][v]]
+						if t ~= nil and tonumber(t.cell) == want then
+							found = v
+							break
+						end
+					end
+					if found ~= nil then
+						start.c[side].trueY = r
+						start.c[side].trueX = found
+						hoverCharacters[side][r] = found
+						-- the engine cursor is drawn from selX/selY, in native
+						-- grid coordinates
+						start.c[side].selY = math.min(sy, math.max(0, (motif.select_info.rows or 1) - 1))
+						start.c[side].selX = math.min(sx, math.max(0, colsN - 1))
+						break
+					end
+				end
+			end
+		end
 
 		-- (temporary init diagnostic removed)
 
@@ -11283,7 +11396,8 @@ if enableCharacterSelect == true then
 		for i = 1, #main.t_selGrid do
 			local g = main.t_selGrid[i]
 			if type(g) == "table" and type(g.chars) == "table" and #g.chars > 1 then
-				sig = sig + (tonumber(g.slot) or 1) * i
+				-- polynomial hash: a sum would let two slot changes cancel out
+				sig = (sig * 31 + (tonumber(g.slot) or 1)) % 1000000007
 			end
 		end
 		return sig
@@ -11335,6 +11449,7 @@ if enableCharacterSelect == true then
 			-- in the signature a projcol edit would not force a fan rebuild and
 			-- the two players could keep drawing with different anchor columns.
 			put(f_num(m['projcol'], f_num(m['left'], 0)))
+			put(tostring(m['bend']))
 			for n = 1, math.max(upR, dnR) do
 				put(carouselLineCols(side, 'up', 'left', n))
 				put(carouselLineCols(side, 'up', 'right', n))
@@ -11424,6 +11539,7 @@ if enableCharacterSelect == true then
 			local mainPos = mainTable['pos']
 			parts[#parts + 1] = tostring(mainPos and mainPos[1])
 			parts[#parts + 1] = tostring(mainTable['projcol'])
+			parts[#parts + 1] = tostring(mainTable['bend'])
 			parts[#parts + 1] = tostring(mainTable['left'])
 			parts[#parts + 1] = tostring(mainTable['center'])
 			parts[#parts + 1] = tostring(sideTable['up'] and sideTable['up']['rows'])
@@ -11714,7 +11830,7 @@ if enableCharacterSelect == true then
 									local sizeX = f_cellSize()
 									local mid = f_carHinge(side)
 									cx, cy = f_projXY(side, 0, 0, cx, cy, e)
-									bend = carXf:shear(e, params, axx, mid, sizeX)
+									bend = carXf:shear(e, params, axx, mid, sizeX, f_carBend(side))
 									refDYc = f_refDY(tc, tr, cy)
 								end
 							end
@@ -12328,6 +12444,7 @@ local function f_readSlidingDef()
 		-- OFF set holds no key for them and the pane ignores both while flat
 		cfg.main.left = math.max(0, math.floor(f_num(r["main.left"], cfg.main.left)))
 		cfg.main.center = f_boolVal(r["main.center"], cfg.main.center)
+		if r["main.bend"] ~= nil then cfg.main.bend = tonumber(r["main.bend"]) end
 		-- the OFF set starts from the ON numbers (a plain toggle moves nothing
 		-- until one of its own rows is edited) and then its own section wins
 		local ro = raw[offKey]
@@ -12438,6 +12555,19 @@ end
 local function f_generalCfg()
 	local g = f_cellProjection() and sliding.general or sliding.generalOff
 	return type(g) == "table" and g or sliding.general
+end
+
+-- Per-player fan bend factor: [Sliding p1]/[Sliding p2] main.bend, falling
+-- back to the legacy shared [Sliding general] projection.bend when missing.
+local function f_sideBend(side)
+	local cfg = sliding["p" .. tostring(side)]
+	local b = (type(cfg) == "table" and type(cfg.main) == "table") and tonumber(cfg.main.bend) or nil
+	if b == nil then
+		local g = (type(f_generalCfg) == "function" and f_generalCfg()) or {}
+		b = tonumber(g.bend)
+	end
+	if b == nil then b = 1 end
+	return b
 end
 
 --;===========================================================
@@ -12718,7 +12848,7 @@ end
 -- from it: the fan then bends around the pane's own axis.  RenderParams uses
 -- rxadd = -xshear, which is why the distance is negated here.
 slideXf.tanCache = slideXf.tanCache or {}
-function slideXf:shear(xf, base, ax, mid, sizeX)
+function slideXf:shear(xf, base, ax, mid, sizeX, kSide)
 	if xf == nil or base == nil or ax == nil or mid == nil or sizeX == nil then
 		return 0
 	end
@@ -12730,6 +12860,7 @@ function slideXf:shear(xf, base, ax, mid, sizeX)
 	local lcy = f_num(lc and lc[2], 0)
 	if lcx <= 0 or lcy <= 0 then return 0 end
 	local k = f_num((type(f_generalCfg) == "function" and f_generalCfg() or {}).bend, 1)
+	if kSide ~= nil then k = f_num(kSide, k) end
 	if k == 0 then return 0 end
 	local ref = lcx
 	if lcx * 3 > lcy * 4 then ref = lcy * 4 / 3 end
@@ -13027,7 +13158,7 @@ local function addCell(drawList, cell, dx, dy, c, r, baseX, baseY, tc, tr, side,
 	local function fanShear(base)
 		local b = slideXf.bend
 		if b == nil then return 0 end
-		return slideXf:shear(xf, base, b.ax, b.mid, b.sizeX)
+		return slideXf:shear(xf, base, b.ax, b.mid, b.sizeX, b.k)
 	end
 
 	-- skipBend: portraits pass true so the pane hinge xshear is not added.
@@ -13108,7 +13239,12 @@ local function addCell(drawList, cell, dx, dy, c, r, baseX, baseY, tc, tr, side,
 	if charData and charData.char_ref ~= nil and charData.hidden == 0 and charData.char ~= 'randomselect' then
 		local portrait = motif.select_info.portrait
 		local loadingPortrait = false
-		if getCharPreloadStatus(charData.char_ref) ~= 'ready' and hasPortraitAnim(portrait.loading) then
+		local preloadReady = true
+		if type(getCharPreloadStatus) == "function" then
+			local okP, stP = pcall(getCharPreloadStatus, charData.char_ref)
+			if okP then preloadReady = (stP == 'ready') end
+		end
+		if not preloadReady and hasPortraitAnim(portrait.loading) then
 			portrait = portrait.loading
 			loadingPortrait = true
 		end
@@ -13260,6 +13396,7 @@ local function buildSideDrawList(drawList, side)
 		bd.ax = ax
 		bd.mid = (w - 1) / 2 - shift
 		bd.sizeX = f_cellMetrics()
+		bd.k = f_sideBend(side)
 	else
 		slideXf.bend = nil
 	end
@@ -13391,7 +13528,8 @@ local function f_slideCellCharsSig()
             for c = 1, #row do
                 local cell = row[c]
                 if type(cell) == "table" then
-                    sig = sig + (tonumber(cell.char_ref) or -1) * (r * 31 + c)
+                    -- polynomial hash: a sum would let two changes cancel out
+                    sig = (sig * 31 + ((tonumber(cell.char_ref) or -1) + 2)) % 1000000007
                 end
             end
         end
@@ -13442,7 +13580,7 @@ function start.newUpdateDrawList()
 		local genBSX, genBSY = f_bgScale()
 		local genPX, genPY = f_portraitPos()
 		local genCfg = f_generalCfg()
-		local genBend = f_num(genCfg and genCfg.bend, 1)
+		local genBend = f_sideBend(side)
 		local genShift = f_paneShift(side)
 		local genCSX, genCSY = 1, 1
 		do
@@ -13594,7 +13732,7 @@ function start.newUpdateDrawList()
 						if xf ~= nil and type(slideXf.shear) == "function" then
 							local bAx = sf.ax or cx
 							local bMid = (f_num(sf.leftCols, 0) + f_num(sf.rightCols, 0)) / 2 - f_num(sf.shift, 0)
-							bend = slideXf:shear(xf, params or {}, bAx, bMid, f_cellMetrics())
+							bend = slideXf:shear(xf, params or {}, bAx, bMid, f_cellMetrics(), f_sideBend(side))
 						end
 					end
 					local psx, psy = 1, 1
@@ -13938,7 +14076,7 @@ function start.f_drawNewCursor(pn, x, y, param, done, offX, offY, side, slotX, s
 		local _, bW = f_windowSize(side)
 		bMid = (bW - 1) / 2 - f_paneShift(side)
 	end
-	local bend = slideXf:shear(xf, params, bAx, bMid, f_cellMetrics())
+	local bend = slideXf:shear(xf, params, bAx, bMid, f_cellMetrics(), f_sideBend(side))
 	local a = params.AnimData
 	animSetFacing(a, getCellFacing(params.facing, x, y))
 	-- Cursor/menu scale * projection slot scale (per-line) for size; other
@@ -14321,13 +14459,16 @@ function charSelectInitalize()
 		dense, nRows, tostring(cols), tostring(axis), tostring(order), #main.t_selGrid,
 		tostring(motif.select_info.rows)))
 
-	local n = numberOfRows > 0 and numberOfRows or 1
+	-- Sliding always parks both cursors on slot 0,0 of their pane.  The engine
+	-- (or the native grid, after a style switch) may have left selX/selY on a
+	-- start cell from another grid, which pushed the cursor to the last column;
+	-- the start cell rows do not exist for sliding, so reset them every time.
 	for s = 1, 2 do
 		local c = start.c and start.c[s]
 		if c ~= nil then
-			if c.selY == nil or c.selY < 0 or c.selY >= n then c.selY = 0 end
-			if c.selX == nil or c.selX < 0 or c.selX >= cols then c.selX = 0 end
-			c.cell = c.selX + cols * c.selY
+			c.selX = 0
+			c.selY = 0
+			c.cell = 0
 		end
 	end
 end
