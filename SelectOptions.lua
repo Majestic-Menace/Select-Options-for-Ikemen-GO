@@ -793,7 +793,7 @@ do
 end
 
 
-S.saveToModule = true
+S.saveToModule = false
 S.cfgName = "system.def"
 S.nativeDefPath = "data/ikemen1/system.def"
 S.styleList = {"carousel", "sliding", "classic"}
